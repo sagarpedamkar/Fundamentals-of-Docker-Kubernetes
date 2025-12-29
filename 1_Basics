@@ -1,0 +1,62 @@
+SDLC: Software Development Life Cycle
+
+Stages: Planning > Design > Development > Testing > Deployment > Monitoring
+Monitoring:
+  Load on the application
+
+In this session focus on Development and Deployment
+
+Developement 
+> Dependancy issues:
+>>> Application dependancies: 
+>>> External Dependancies: Python/Java version, Libraries, OS related software.
+
+Process > Write down the steps for deployment process
+
+----------------------
+
+WORA = Write Once Run Anywhere
+
+
+for Java Project: 
+Binary > Byte Code > 
+For OS: JVM = java virtual machine
+
+------------------
+Docker: Like a script we are putting all the data and process (dependancies and all)
+Instructions > via Docker file
+
+Docker > Docker File > Docker > Build > Docker Image
+
+When Docker Image runs then it will create "Container".
+Running instance of Docker called as Container.
+
+Docker Hub: Docker Repository > Registry
+In AWS > ECR 
+In Google > GCR
+---------------------
+
+Backend 
+Service 1
+Application 1
+  Version 1.0.0
+  Version 1.0.1
+
+Service 2
+Application 2
+  Version 1.0
+  Version 1.1
+
+All images those are pushing have a tag.
+
+Docker registry will automatically tag it latest.
+
+Can we repush tag again and again. >> Immutability
+
+
+
+
+
+
+
+
